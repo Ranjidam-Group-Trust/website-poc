@@ -589,8 +589,8 @@ img {
 }
 
 .team-avatar {
-  width: 72px;
-  height: 72px;
+  width: 96px;
+  height: 96px;
   border-radius: var(--radius-full);
   background: linear-gradient(135deg, #38bdf8, #059669);
   color: #ffffff;
@@ -598,9 +598,25 @@ img {
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   margin: 0 auto 1.25rem auto;
-  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.25);
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.2);
+  overflow: hidden;
+  border: 3px solid #ffffff;
+  outline: 2px solid var(--border);
+  transition: transform 0.25s ease, outline-color 0.25s ease;
+}
+
+.team-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.team-card:hover .team-avatar {
+  outline-color: var(--primary);
+  transform: scale(1.04);
 }
 
 .team-name {
